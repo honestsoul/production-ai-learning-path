@@ -1,6 +1,6 @@
 # Production AI Learning Path
 
-![Production AI Learning Path](./assets/architecture-banner.png)
+![Production AI Learning Path](./assets/production-ai-path-banner.png)
 
 **A practitioner's roadmap for engineers, architects, and career switchers who want to build, evaluate, secure, and ship LLM and agent systems that survive production.**
 
